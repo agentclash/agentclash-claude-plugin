@@ -1,6 +1,6 @@
 {
   "name": "agentclash",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Improve an existing agent with meaningful regression tests and measured baseline/candidate comparisons. Design and validate suites without an AgentClash account; run your actual agent in your own Python environment.",
   "author": {
     "name": "AgentClash",
