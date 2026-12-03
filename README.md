@@ -17,7 +17,11 @@ claude plugin marketplace add agentclash/agentclash-claude-plugin
 claude plugin install agentclash@agentclash
 ```
 
-Start a new session and try: “Help me turn a duplicate refund into a regression test.” Use fictional transaction IDs and describe which payment and subscription the test must preserve.
+Start a new session and ask:
+
+> Use AgentClash to test a duplicate refund. Refund the duplicate once and preserve the original charge and active subscription.
+
+Use fictional transaction IDs. AgentClash creates and validates the test files so you can run them against your Python callable. For a first run without your own agent, ask to run the bundled example against its faulty and corrected sample targets.
 
 ## How it works
 
@@ -27,7 +31,7 @@ Compilation and validation prepare exact tests for local execution. Follow the r
 
 On claude.ai and Cowork, add or connect the remote MCP from the plugin's **Connectors** tab if prompted. If the host lacks access to your project, the run skill gives you commands to run locally.
 
-Save is optional. The run and compare skills check the public import configuration without sending a report. To save a supported complete report, sign in on the AgentClash website and choose the file yourself. Review the file for sensitive data before import.
+For a complete report from your own agent, the run and compare skills can offer a **Check report import** link. The AgentClash website checks support before you sign in and select a file. Review the report for sensitive data before importing it.
 
 ## Supported platforms
 
